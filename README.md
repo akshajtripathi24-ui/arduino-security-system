@@ -2,7 +2,7 @@
 
 A small alarm system for the Arduino Uno. It watches a doorway with an ultrasonic sensor, gives you 10 seconds to type your code, then sounds a siren. It also has a servo "lock", lockouts for wrong guesses and a code you can change from the keypad.
 
-**[View the full project page →](https://akshajtripathi24-ui.github.io/arduino-security-system/)** (wiring diagram, screen simulator, code walkthrough and troubleshooter)
+**[View the full project page →](https://akshajtripathi24-ui.github.io/arduino-security-system/)** (a working simulator of the whole system, wiring diagram, screen guide, code walkthrough and troubleshooter)
 
 ## Features
 
@@ -79,7 +79,9 @@ Keypad ribbon, in the order that worked:
 |---|---|
 | [`security_system/security_system.ino`](security_system/security_system.ino) | The main sketch |
 | [`self_test/self_test.ino`](self_test/self_test.ino) | Hardware self-test: I2C scan, LCD, LEDs, buzzer, servo, then a live keypad/button/sensor test |
-| [`index.html`](index.html) | The project page (GitHub Pages) |
+| [`index.html`](index.html) | The project page (GitHub Pages), part of the [Akshaj Tech](https://akshajtripathi24-ui.github.io/) site |
+| [`alarm.js`](alarm.js) | The sketch copied line by line into JavaScript, so the page's simulator acts like the real board |
+| [`sec.js`](sec.js) | The page's simulator, screen guide, troubleshooter and code viewer |
 
 ## Troubleshooting
 
