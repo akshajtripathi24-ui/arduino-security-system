@@ -17,18 +17,20 @@ A small alarm system for the Arduino Uno. It watches a doorway with an ultrasoni
 
 ## Parts
 
-| Part | Qty |
-|---|---|
-| Arduino Uno | 1 |
-| 16×2 LCD with I2C backpack (address `0x27`) | 1 |
-| 4×4 membrane keypad | 1 |
-| HC-SR04 ultrasonic sensor | 1 |
-| SG90 micro servo | 1 |
-| **Passive** buzzer | 1 |
-| Push button | 1 |
-| Green + red LED | 2 |
-| 220 Ω resistors | 2 |
-| Breadboard + jumper wires | — |
+| Part | Qty | Where to get it |
+|---|---|---|
+| Arduino Uno | 1 | [Arduino Uno Rev3 ↗](https://store-usa.arduino.cc/products/arduino-uno-rev3) |
+| 16×2 LCD with I2C backpack (address `0x27`) | 1 | [16×2 I2C LCD ↗](https://www.amazon.com/s?k=16x2+LCD+I2C+backpack) |
+| 4×4 membrane keypad | 1 | [4×4 keypad ↗](https://www.amazon.com/s?k=4x4+membrane+keypad) |
+| HC-SR04 ultrasonic sensor | 1 | [HC-SR04 ↗](https://www.amazon.com/s?k=HC-SR04+ultrasonic+sensor) |
+| SG90 micro servo | 1 | [SG90 servo ↗](https://www.amazon.com/s?k=SG90+micro+servo) |
+| **Passive** buzzer | 1 | [Passive buzzer ↗](https://www.amazon.com/s?k=passive+buzzer+module) |
+| Push button | 1 | [Push button ↗](https://www.amazon.com/s?k=tactile+push+button+6mm) |
+| Green + red LED | 2 | [LEDs ↗](https://www.amazon.com/s?k=5mm+LED+assortment+kit) |
+| 220 Ω resistors | 2 | [220 Ω resistors ↗](https://www.amazon.com/s?k=220+ohm+resistor) |
+| Breadboard + jumper wires | — | [Breadboard + wires ↗](https://www.amazon.com/s?k=breadboard+jumper+wire+kit) |
+
+*Links: the official page for the Arduino. The small modules are made by lots of brands, so those links are a store search: any brand with the same part number works.*
 
 **Libraries:** install `LiquidCrystal I2C` (Frank de Brabander) and `Keypad` (Mark Stanley, Alexander Brevig) from the Library Manager. `Servo`, `EEPROM` and `Wire` come with the IDE.
 
